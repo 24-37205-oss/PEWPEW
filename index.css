@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Header */
+header {
+    background-color: #8A2BE2;
+    padding: 15px 20px;
+}
+
+.logo {
+    color: black;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    display: inline-block;
+}
+
+nav {
+    display: inline-block;
+    float: right;
+    margin-top: 10px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav a.active {
+    border-bottom: 2px solid black;
+    padding-bottom: 3px;
+}
+
+/* Content */
+.content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 140px);
+    padding: 20px;
+}
+
+.profile-img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 50px;
+}
+
+.text-content h3 {
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.text-content h1 {
+    font-size: 32px;
+    color: #222;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.text-content p {
+    font-size: 16px;
+    color: #444;
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    background-color: #8A2BE2;
+    padding: 15px 20px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.footer-logo {
+    color: black;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    display: inline-block;
+}
+
+.social-icons {
+    display: inline-block;
+    margin-left: 15px;
+}
+
+.social-icons a {
+    color: black;
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.copyright {
+    float: right;
+    color: black;
+    font-size: 14px;
+    margin-top: 5px;
+}
